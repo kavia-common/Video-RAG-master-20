@@ -166,3 +166,135 @@
 2025-12-04 16:14:33,872 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 266, Duration: 0ms
 2025-12-04 16:14:34,064 - Knowledge - INFO - Saving knowledge to Redis...
 2025-12-04 16:14:34,275 - Knowledge - INFO - Knowledge saved to Redis successfully
+2025-12-04 16:27:33,063 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-12-04 16:27:33,365 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2025-12-04 16:27:33,576 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-12-04 16:27:33,781 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=25, max_concurrent_llm_calls=50
+2025-12-04 16:27:34,654 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-12-04 16:27:34,834 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-12-04 16:27:35,054 - Knowledge - INFO - load persisted knowledge: begin
+2025-12-04 16:27:35,355 - Knowledge - INFO - Persisted knowledge files in /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/.knowledge have been renamed to use .json
+2025-12-04 16:27:35,520 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:35,755 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:36,063 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:36,273 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:36,485 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/videomme_json_file.json
+2025-12-04 16:27:36,827 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 88ms
+2025-12-04 16:27:37,850 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: evals/videomme_json_file.json, Duration: 834ms
+2025-12-04 16:27:38,025 - Knowledge - INFO - persist search terms embedding for evals/videomme_json_file.json
+2025-12-04 16:27:38,202 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/videomme_json_file.json
+2025-12-04 16:27:38,402 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:38,619 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:38,893 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:39,095 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:39,268 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/MLVU_Dev.json
+2025-12-04 16:27:39,560 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 79ms
+2025-12-04 16:27:40,018 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: evals/MLVU_Dev.json, Duration: 232ms
+2025-12-04 16:27:40,208 - Knowledge - INFO - persist search terms embedding for evals/MLVU_Dev.json
+2025-12-04 16:27:40,392 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/MLVU_Dev.json
+2025-12-04 16:27:40,566 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:40,769 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:41,011 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:41,234 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:41,443 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/ape_tools/ape_service.py
+2025-12-04 16:27:41,711 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 74ms
+2025-12-04 16:27:42,249 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: ape_tools/ape_service.py, Duration: 350ms
+2025-12-04 16:27:42,417 - Knowledge - INFO - persist search terms embedding for ape_tools/ape_service.py
+2025-12-04 16:27:42,652 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/ape_tools/ape_service.py
+2025-12-04 16:27:42,795 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:43,005 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:43,258 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:43,440 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:43,664 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_longvideobench.py
+2025-12-04 16:27:43,979 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 75ms
+2025-12-04 16:27:44,774 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: evals/generate_longvideobench.py, Duration: 564ms
+2025-12-04 16:27:44,983 - Knowledge - INFO - persist search terms embedding for evals/generate_longvideobench.py
+2025-12-04 16:27:45,209 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_longvideobench.py
+2025-12-04 16:27:45,388 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:45,569 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:45,852 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:46,066 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:46,253 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/vidrag_pipeline.py
+2025-12-04 16:27:46,510 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 75ms
+2025-12-04 16:27:46,963 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: vidrag_pipeline/vidrag_pipeline.py, Duration: 297ms
+2025-12-04 16:27:47,124 - Knowledge - INFO - persist search terms embedding for vidrag_pipeline/vidrag_pipeline.py
+2025-12-04 16:27:47,343 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/vidrag_pipeline.py
+2025-12-04 16:27:47,518 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:47,719 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:47,972 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:48,193 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:48,407 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_videomme.py
+2025-12-04 16:27:48,694 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 81ms
+2025-12-04 16:27:51,296 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: evals/generate_videomme.py, Duration: 2354ms
+2025-12-04 16:27:51,462 - Knowledge - INFO - persist search terms embedding for evals/generate_videomme.py
+2025-12-04 16:27:51,651 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_videomme.py
+2025-12-04 16:27:51,831 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:52,002 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:52,228 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:52,419 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:52,590 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/filter_keywords.py
+2025-12-04 16:27:52,880 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 79ms
+2025-12-04 16:27:53,292 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: vidrag_pipeline/tools/filter_keywords.py, Duration: 213ms
+2025-12-04 16:27:53,499 - Knowledge - INFO - persist search terms embedding for vidrag_pipeline/tools/filter_keywords.py
+2025-12-04 16:27:53,682 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/filter_keywords.py
+2025-12-04 16:27:53,856 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:54,092 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:54,326 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:54,539 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:54,713 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/readme.md
+2025-12-04 16:27:55,019 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 81ms
+2025-12-04 16:27:55,453 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: readme.md, Duration: 219ms
+2025-12-04 16:27:55,627 - Knowledge - INFO - persist search terms embedding for readme.md
+2025-12-04 16:27:55,824 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/readme.md
+2025-12-04 16:27:56,001 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:56,212 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:56,414 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:56,590 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:56,792 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/rag_retriever_dynamic.py
+2025-12-04 16:27:57,042 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 79ms
+2025-12-04 16:27:57,490 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: vidrag_pipeline/tools/rag_retriever_dynamic.py, Duration: 220ms
+2025-12-04 16:27:57,738 - Knowledge - INFO - persist search terms embedding for vidrag_pipeline/tools/rag_retriever_dynamic.py
+2025-12-04 16:27:57,955 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/rag_retriever_dynamic.py
+2025-12-04 16:27:58,153 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:58,365 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:58,636 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:27:58,831 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:27:59,054 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/ape_tools/ape_api.py
+2025-12-04 16:27:59,348 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 76ms
+2025-12-04 16:27:59,743 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: ape_tools/ape_api.py, Duration: 220ms
+2025-12-04 16:27:59,931 - Knowledge - INFO - persist search terms embedding for ape_tools/ape_api.py
+2025-12-04 16:28:00,099 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/ape_tools/ape_api.py
+2025-12-04 16:28:00,327 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:28:00,496 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:28:00,750 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:28:00,982 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:28:01,186 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/scene_graph.py
+2025-12-04 16:28:01,482 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 79ms
+2025-12-04 16:28:01,928 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: vidrag_pipeline/tools/scene_graph.py, Duration: 230ms
+2025-12-04 16:28:02,155 - Knowledge - INFO - persist search terms embedding for vidrag_pipeline/tools/scene_graph.py
+2025-12-04 16:28:02,357 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/vidrag_pipeline/tools/scene_graph.py
+2025-12-04 16:28:02,545 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:28:02,740 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:28:03,062 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Video-RAG-master-20.git:kavia-main
+2025-12-04 16:28:03,261 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f6945838150>
+2025-12-04 16:28:03,433 - Knowledge - INFO - persist ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_mlvu.py
+2025-12-04 16:28:03,726 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 78ms
+2025-12-04 16:28:04,143 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: evals/generate_mlvu.py, Duration: 182ms
+2025-12-04 16:28:04,331 - Knowledge - INFO - persist search terms embedding for evals/generate_mlvu.py
+2025-12-04 16:28:04,516 - Knowledge - INFO - process ingested knowledge for /app/data/gadgeon6461/20/b399824/Video-RAG-master-20/evals/generate_mlvu.py
+2025-12-04 16:28:04,733 - Knowledge - INFO - Loaded 12 files from persisted knowledge
+2025-12-04 16:28:04,935 - Knowledge - INFO - load persisted knowledge: end
+2025-12-04 16:28:05,135 - Knowledge - INFO - Redis support added with prefix knowledge:b399824:
+2025-12-04 16:28:05,340 - Knowledge - INFO - Starting knowledge initialization for ID: x7cEpE-b399824
+2025-12-04 16:28:05,508 - Knowledge - INFO - 🔍 Checking Redis for build_id: b399824
+2025-12-04 16:28:05,737 - Knowledge - INFO - 🔍 Full session ID: x7cEpE-b399824
+2025-12-04 16:28:05,967 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b399824:
+2025-12-04 16:28:06,178 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-12-04 16:28:06,383 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-12-04 16:28:06,576 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b399824
+2025-12-04 16:28:06,795 - Knowledge - INFO - ✅ Redis cache found! Loading knowledge...
+2025-12-04 16:28:06,978 - Knowledge - INFO - ✅ Successfully loaded from Redis: 12 files
+2025-12-04 16:28:07,184 - Knowledge - INFO - ✅ Redis load complete: 12 files in 1.01s
+2025-12-04 16:28:07,373 - Knowledge - INFO - ⚡ Total Redis path: 1.01s (vs ~300s from disk)
+2025-12-04 16:28:07,592 - Knowledge - INFO - Saving knowledge to Redis...
+2025-12-04 16:28:07,767 - Knowledge - INFO - Knowledge saved to Redis successfully
